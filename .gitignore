@@ -1,0 +1,19 @@
+# Carpetas generadas automáticamente por Unreal
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Archivos de Visual Studio (si usas C++)
+*.sln
+*.user
+*.log
+*.tmp
+
+# Configuración de IDEs
+.vscode/
+.idea/
+
+# Archivos temporales
+*.bak
+*.swp
